@@ -1,0 +1,4 @@
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.course{margin:0;padding:22px;width:100%;border-top:4px solid var(--violet);transition:transform .25s,border-color .25s}
+.course:hover{transform:translateY(-8px);border-color:var(--pink)}
+@media (max-width:700px){.grid{grid-template-columns:1fr}}
