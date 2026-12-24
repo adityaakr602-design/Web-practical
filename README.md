@@ -1,5 +1,5 @@
 # Web Development Lab (RU-100-01-00002-V2, Set B)
-Rahul K Gupta, B.Tech 1st Sem
+Aditya Kumar, B.Tech 1st Sem
 
 1. [Travel information page](practical-1-travel/)
 2. [Event registration form](practical-2-registration/)
